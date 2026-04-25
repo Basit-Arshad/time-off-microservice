@@ -127,9 +127,7 @@ npm install
 
 npm run start:dev
 
-Application URL:
 
-http://localhost:3000
 
 API base URL:
 
